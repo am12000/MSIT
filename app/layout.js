@@ -8,6 +8,7 @@ export const metadata = {
 const navigation = [
   { href: '/MSIT/', label: '홈' },
   { href: '/MSIT/today/', label: '오늘의 시사' },
+  { href: '/MSIT/water-environment-energy/', label: '물·환경·에너지' },
   { href: '/MSIT/glossary/', label: '용어사전' }
 ];
 
